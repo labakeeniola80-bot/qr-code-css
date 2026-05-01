@@ -1,0 +1,38 @@
+body {
+    background-color: paleturquoise;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.container {
+    border-radius: 15px;
+    background-color: white;
+    padding: 20px;
+    text-align: center;
+    width: 200px;
+
+}
+.box {
+    background-color: skyblue;
+    padding: 20px;
+    border-radius: 10px;
+    height: 150px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    
+}
+.container img {
+    width: 70%;
+}
+.h2 {
+    margin-top: 15px 0 10px;
+    font-size: 18px;
+}
+.p {
+    color: gray;
+    font-size: 14px;
+}
+
